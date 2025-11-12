@@ -24,7 +24,7 @@ func main() {
 
 	// OUTPUT
 	// display the result
-	fmt.Println("The value of the length, width, and height of the cube are", math.Cbrt(VOLUME))
+	fmt.Println("The length, width, and height of a cube with a volume of 1000 mm³ is ", math.Cbrt(VOLUME), "mm.")
 
 	fmt.Println("\nDone.")
 }
