@@ -17,7 +17,7 @@ let answer: number = Math.cbrt(VOLUME)
 // OUTPUT
 // display the result
 console.log(
-  "The values of the length, width, and height of the cube are " + Math.cbrt(VOLUME) 
+  "The length, width, and height of cube with a volume of 1000 mm³ is " + Math.cbrt(VOLUME), " mm. "
 );
 
 console.log("\nDone.");
